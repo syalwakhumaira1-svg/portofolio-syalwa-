@@ -8,122 +8,123 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="background-grid" aria-hidden="true"></div>
 
-    <div class="background-grid"></div>
+    <svg class="lightning-overlay" viewBox="0 0 1440 900"
+         preserveAspectRatio="none" aria-hidden="true">
 
-    <svg class="lightning-overlay" viewBox="0 0 1440 900" preserveAspectRatio="none">
-        <path class="lightning lightning-cyan" d="M120 0 L90 130 L145 180 L70 330 L115 390"/>
-        <path class="lightning lightning-pink" d="M1250 0 L1290 150 L1230 220 L1340 390 L1280 470"/>
+        <g class="bolt-group bolt-cyan">
+            <path class="bolt" d="M930 -20 L865 85 L920 126 L830 220 L876 258 L752 365 L802 407 L642 550 L690 594 L558 760" />
+            <path class="bolt branch" d="M830 220 L731 216 L690 275 L610 293" />
+            <path class="bolt branch" d="M752 365 L855 348 L909 398 L1015 410" />
+            <path class="bolt branch" d="M642 550 L555 530 L510 580 L432 594" />
+        </g>
+
+        <g class="bolt-group bolt-pink">
+            <path class="bolt" d="M280 -20 L340 83 L292 126 L385 225 L346 270 L470 378 L424 423 L560 552 L510 600 L650 760" />
+            <path class="bolt branch" d="M385 225 L485 217 L528 270 L608 286" />
+            <path class="bolt branch" d="M470 378 L370 360 L318 410 L220 421" />
+        </g>
     </svg>
 
-    <div class="power-flash"></div>
-    <div class="scanlines"></div>
+    <div class="power-flash" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <main class="container">
 
         <header class="header">
-            <a href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/" class="logo">
-                SK<span>//</span>
-            </a>
+            <a
+                href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/"
+                class="logo"
+                aria-label="Kembali ke halaman utama grup"
+            >SK<span>//</span></a>
 
-            <div class="system-status">
-                <span class="status-dot"></span>
-                PROFILE PORTAL / ONLINE
+            <div class="header-actions">
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    <span>PROFILE PORTAL / ONLINE</span>
+                </div>
+
+                <a
+                    href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/"
+                    class="back-button"
+                >
+                    <span>←</span> BACK TO MAIN PAGE
+                </a>
+
             </div>
-
-            <a href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/" class="back-button">
-                ← BACK TO MAIN PAGE
-            </a>
         </header>
 
         <section class="profile-header">
-            <p class="profile-eyebrow">PERSONAL DOCUMENTS / 2026</p>
 
-            <h1>
-                SYALWA
-                <span>KHUMAIRA.</span>
-            </h1>
+            <p class="eyebrow">
+                <span>◆</span> PERSONAL DOCUMENTS / 2026
+            </p>
 
-            <p class="profile-description">
+            <h1>SYALWA <span>KHUMAIRA.</span></h1>
+
+            <p class="description">
                 Selamat datang di halaman personal saya.
                 Access my profile and documents below.
             </p>
 
             <div class="profile-meta">
-                <div class="meta-item">
-                    <span class="meta-label">ACCESS LEVEL</span>
-                    <span class="meta-value">DOCUMENT ACCESS</span>
-                </div>
-
-                <div class="meta-item">
-                    <span class="meta-label">AVAILABLE DATA</span>
-                    <span class="meta-value">3 FILES AVAILABLE</span>
-                </div>
+                <span><i></i> DOCUMENT ACCESS</span>
+                <span>3 FILES AVAILABLE</span>
             </div>
+
         </section>
 
-        <section class="documents-section">
+        <section class="documents" aria-labelledby="documents-title">
 
-            <div class="section-top">
+            <div class="section-heading">
+
                 <div>
                     <p class="section-kicker">01 / SELECT A FILE</p>
-                    <h2>DOCUMENT ARCHIVE</h2>
+                    <h2 id="documents-title">DOCUMENT <span>ARCHIVE</span></h2>
                 </div>
 
                 <span class="archive-id">SK-2026</span>
+
             </div>
 
-            <nav class="menu">
+            <nav class="menu" aria-label="Personal documents">
 
-                <a href="https://docs.google.com/document/d/11X9_DfAOB2VnPRsyGYvLqLYJmi5EDvxA_Lqjv-k4Avw/edit?usp=drivesdk"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="menu-button">
-
-                    <div class="menu-left">
-                        <span class="menu-number">01</span>
-                        <div class="menu-text">
-                            <strong>SURAT LAMARAN PEKERJAAN</strong>
-                            <small>APPLICATION DOCUMENT</small>
-                        </div>
-                    </div>
-
+                <a
+                    href="https://docs.google.com/document/d/11X9_DfAOB2VnPRsyGYvLqLYJmi5EDvxA_Lqjv-k4Avw/edit?usp=drivesdk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
+                    <span class="number">01</span>
+                    <span class="button-text">SURAT LAMARAN PEKERJAAN</span>
                     <span class="file-type">DOC</span>
-                    <span class="menu-arrow">↗️</span>
+                    <span class="arrow">↗️</span>
                 </a>
 
-                <a href="https://syalwakhumaira1-svg.github.io/syalwa-cv-/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="menu-button">
-
-                    <div class="menu-left">
-                        <span class="menu-number">02</span>
-                        <div class="menu-text">
-                            <strong>CV WEBSITE</strong>
-                            <small>ONLINE PORTFOLIO</small>
-                        </div>
-                    </div>
-
+                <a
+                    href="https://syalwakhumaira1-svg.github.io/syalwa-cv-/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
+                    <span class="number">02</span>
+                    <span class="button-text">CV WEBSITE</span>
                     <span class="file-type">WEB</span>
-                    <span class="menu-arrow">↗️</span>
+                    <span class="arrow">↗️</span>
                 </a>
 
-                <a href="https://canva.link/035o2cz6irlrm1d"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="menu-button">
-
-                    <div class="menu-left">
-                        <span class="menu-number">03</span>
-                        <div class="menu-text">
-                            <strong>CV PPT</strong>
-                            <small>PRESENTATION FILE</small>
-                        </div>
-                    </div>
-
+                <a
+                    href="https://canva.link/035o2cz6irlrm1d"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
+                    <span class="number">03</span>
+                    <span class="button-text">CV PPT</span>
                     <span class="file-type">PPT</span>
-                    <span class="menu-arrow">↗️</span>
+                    <span class="arrow">↗️</span>
                 </a>
 
             </nav>
@@ -131,10 +132,9 @@
 
         <footer class="footer">
             <p>©️ 2026 SYALWA KHUMAIRA</p>
-            <p>PERSONAL PAGE <span>•</span> ALL RIGHTS RESERVED</p>
+            <p>PERSONAL PAGE <span>◆</span> ALL RIGHTS RESERVED</p>
         </footer>
 
     </main>
-
 </body>
 </html>
